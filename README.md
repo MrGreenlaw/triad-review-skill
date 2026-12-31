@@ -10,7 +10,22 @@ It reviews the idea from three separate viewpoints, and none of them is allowed 
 
 It then cuts the idea down to its smallest useful version and gives one verdict: **PURSUE**, **SHELVE**, or **KILL**. The verdict comes with the question the decision hinges on and the cheapest test that would answer it.
 
-## Install
+## Try it without installing
+
+Paste this into Claude, or any AI assistant that can search the web:
+
+```
+I am deciding whether to do this: [your idea]. I have [hours] a week and [budget].
+
+Review it three separate times, and don't soften any of them:
+1. The Pessimist: it is a year from now and this failed. What killed it?
+2. The Analyst: search the web. Who has tried this, what happened, and what do we not know?
+3. The Optimist: if it works, how much does it really matter?
+
+Then cut the idea down to its smallest useful version. Give me one verdict, PURSUE, SHELVE, or KILL, and the cheapest test that could change your mind.
+```
+
+## Install the full skill
 
 **Claude Code**
 
